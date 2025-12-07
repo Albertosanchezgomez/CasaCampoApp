@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		02ACECC22EE45F660090F8B3 /* Home in Frameworks */ = {isa = PBXBuildFile; productRef = 02ACECC12EE45F660090F8B3 /* Home */; };
+		02D3C1D12EDC866900B036E1 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 02D3C1D02EDC866900B036E1 /* Auth */; };
+		02D3C1E72EDC894400B036E1 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = 02D3C1E62EDC894400B036E1 /* Core */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		02D3C1A42EDC846500B036E1 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +58,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				02D3C1D12EDC866900B036E1 /* Auth in Frameworks */,
+				02D3C1E72EDC894400B036E1 /* Core in Frameworks */,
+				02ACECC22EE45F660090F8B3 /* Home in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +87,7 @@
 				02D3C1982EDC846200B036E1 /* CCApp */,
 				02D3C1A62EDC846500B036E1 /* CCAppTests */,
 				02D3C1B02EDC846500B036E1 /* CCAppUITests */,
+				02D3C1CF2EDC866900B036E1 /* Frameworks */,
 				02D3C1972EDC846200B036E1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +100,13 @@
 				02D3C1AD2EDC846500B036E1 /* CCAppUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		02D3C1CF2EDC866900B036E1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +129,9 @@
 			);
 			name = CCApp;
 			packageProductDependencies = (
+				02D3C1D02EDC866900B036E1 /* Auth */,
+				02D3C1E62EDC894400B036E1 /* Core */,
+				02ACECC12EE45F660090F8B3 /* Home */,
 			);
 			productName = CCApp;
 			productReference = 02D3C1962EDC846200B036E1 /* CCApp.app */;
@@ -195,6 +215,12 @@
 			);
 			mainGroup = 02D3C18D2EDC846200B036E1;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				02D3C1CE2EDC865B00B036E1 /* XCLocalSwiftPackageReference "CCApp/Modules/Auth" */,
+				02D3C1E52EDC893E00B036E1 /* XCLocalSwiftPackageReference "CCApp/Modules/Core" */,
+				02D3C1E82EDCA4AD00B036E1 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				02ACECC02EE45F5C0090F8B3 /* XCLocalSwiftPackageReference "CCApp/Modules/Home" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 02D3C1972EDC846200B036E1 /* Products */;
 			projectDirPath = "";
@@ -330,6 +356,7 @@
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
@@ -386,6 +413,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -578,6 +606,47 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		02ACECC02EE45F5C0090F8B3 /* XCLocalSwiftPackageReference "CCApp/Modules/Home" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = CCApp/Modules/Home;
+		};
+		02D3C1CE2EDC865B00B036E1 /* XCLocalSwiftPackageReference "CCApp/Modules/Auth" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = CCApp/Modules/Auth;
+		};
+		02D3C1E52EDC893E00B036E1 /* XCLocalSwiftPackageReference "CCApp/Modules/Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = CCApp/Modules/Core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		02D3C1E82EDCA4AD00B036E1 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		02ACECC12EE45F660090F8B3 /* Home */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Home;
+		};
+		02D3C1D02EDC866900B036E1 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Auth;
+		};
+		02D3C1E62EDC894400B036E1 /* Core */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Core;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 02D3C18E2EDC846200B036E1 /* Project object */;
 }
